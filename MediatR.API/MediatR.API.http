@@ -1,0 +1,6 @@
+@MediatR.API_HostAddress = http://localhost:5241
+
+GET {{MediatR.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
